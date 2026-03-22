@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Adapter/Adapter.csproj" />
+  <Project Path="Module-8-Homework/Decorator.csproj" />
+</Solution>
